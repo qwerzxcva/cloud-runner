@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-04",
+ "engine": "B-rule full(240d window)",
+ "n_candidates": 1,
+ "candidates": [
+  {
+   "code": "605255",
+   "name": "天普股份",
+   "price": 66.5,
+   "pct": 4.56,
+   "vlb": 0.9,
+   "pos240": 0.22,
+   "days": 643
+  }
+ ]
+}
