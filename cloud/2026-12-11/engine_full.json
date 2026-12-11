@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-11",
+ "engine": "B-rule full(240d window)",
+ "n_candidates": 1,
+ "candidates": [
+  {
+   "code": "605289",
+   "name": "罗曼股份",
+   "price": 57.93,
+   "pct": 4.91,
+   "vlb": 1.03,
+   "pos240": 0.336,
+   "days": 676
+  }
+ ]
+}
