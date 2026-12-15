@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-15",
+ "engine": "B-rule full(240d window)",
+ "n_candidates": 2,
+ "candidates": [
+  {
+   "code": "603986",
+   "name": "兆易创新",
+   "price": 217.6,
+   "pct": 0.16,
+   "vlb": 0.9,
+   "pos240": 0.321,
+   "days": 676
+  },
+  {
+   "code": "600783",
+   "name": "鲁信创投",
+   "price": 12.07,
+   "pct": 0.67,
+   "vlb": 1.68,
+   "pos240": 0.33,
+   "days": 676
+  }
+ ]
+}
