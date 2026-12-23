@@ -1,34 +1,6 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "engine": "B-rule full(240d window)",
- "n_candidates": 3,
- "candidates": [
-  {
-   "code": "603040",
-   "name": "新坐标",
-   "price": 50.9,
-   "pct": 1.62,
-   "vlb": 0.98,
-   "pos240": 0.296,
-   "days": 676
-  },
-  {
-   "code": "600343",
-   "name": "航天动力",
-   "price": 15.56,
-   "pct": 1.04,
-   "vlb": 1.95,
-   "pos240": 0.341,
-   "days": 648
-  },
-  {
-   "code": "603409",
-   "name": "汇通控股",
-   "price": 15.38,
-   "pct": 1.72,
-   "vlb": 1.75,
-   "pos240": 0.344,
-   "days": 397
-  }
- ]
+ "n_candidates": 0,
+ "candidates": []
 }
