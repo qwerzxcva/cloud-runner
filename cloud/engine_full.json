@@ -1,52 +1,6 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "engine": "B-rule full(240d window)",
- "n_candidates": 5,
- "candidates": [
-  {
-   "code": "605376",
-   "name": "博迁新材",
-   "price": 60.0,
-   "pct": 1.2,
-   "vlb": 0.83,
-   "pos240": 0.252,
-   "days": 676
-  },
-  {
-   "code": "603538",
-   "name": "美诺华",
-   "price": 17.61,
-   "pct": 1.21,
-   "vlb": 0.82,
-   "pos240": 0.296,
-   "days": 676
-  },
-  {
-   "code": "603773",
-   "name": "沃格光电",
-   "price": 43.74,
-   "pct": 3.09,
-   "vlb": 1.37,
-   "pos240": 0.304,
-   "days": 676
-  },
-  {
-   "code": "603063",
-   "name": "禾望电气",
-   "price": 17.45,
-   "pct": 1.28,
-   "vlb": 1.1,
-   "pos240": 0.321,
-   "days": 676
-  },
-  {
-   "code": "601212",
-   "name": "白银有色",
-   "price": 4.32,
-   "pct": 1.41,
-   "vlb": 0.92,
-   "pos240": 0.334,
-   "days": 676
-  }
- ]
+ "n_candidates": 0,
+ "candidates": []
 }
